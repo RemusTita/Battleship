@@ -1,0 +1,12 @@
+C:\Users\titar\RiderProjects\BattleshipLite\BattleshipLiteLibrary\bin\Debug\BattleshipLiteLibrary.dll
+C:\Users\titar\RiderProjects\BattleshipLite\BattleshipLiteLibrary\bin\Debug\BattleshipLiteLibrary.pdb
+C:\Users\titar\RiderProjects\BattleshipLite\BattleshipLiteLibrary\obj\Debug\BattleshipLiteLibrary.csproj.AssemblyReference.cache
+C:\Users\titar\RiderProjects\BattleshipLite\BattleshipLiteLibrary\obj\Debug\BattleshipLiteLibrary.csproj.CoreCompileInputs.cache
+C:\Users\titar\RiderProjects\BattleshipLite\BattleshipLiteLibrary\obj\Debug\BattleshipLiteLibrary.dll
+C:\Users\titar\RiderProjects\BattleshipLite\BattleshipLiteLibrary\obj\Debug\BattleshipLiteLibrary.pdb
+X:\Projects\BattleshipLite\BattleshipLiteLibrary\bin\Debug\BattleshipLiteLibrary.dll
+X:\Projects\BattleshipLite\BattleshipLiteLibrary\bin\Debug\BattleshipLiteLibrary.pdb
+X:\Projects\BattleshipLite\BattleshipLiteLibrary\obj\Debug\BattleshipLiteLibrary.csproj.AssemblyReference.cache
+X:\Projects\BattleshipLite\BattleshipLiteLibrary\obj\Debug\BattleshipLiteLibrary.csproj.CoreCompileInputs.cache
+X:\Projects\BattleshipLite\BattleshipLiteLibrary\obj\Debug\BattleshipLiteLibrary.dll
+X:\Projects\BattleshipLite\BattleshipLiteLibrary\obj\Debug\BattleshipLiteLibrary.pdb
